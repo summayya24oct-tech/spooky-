@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spooky story</title>
+    <style>
+        body.dark {
+            color: white;
+            background: black;
+        }
+    
+        button {
+            display: block;
+            margin: 5px;
+        }
+    
+        .textEntry {
+            margin-top: 12px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+   <h1>The Basement</h1>
+   <p id="story">I Want To Find My Friend And He Was Hiding In Basement</p>
+   <button onclick="godark()">get in the mood</button>
+   <div class="textEntry">Type Your Name If YOU DARE<input type="text" id="Name"></div>
+<button onclick="typeAndScream()">Please, Please Don't Click Me</button>
+   <button onclick=" finishTheStory()">tell me what happen</button>
+   <script>
+    function godark()
+    {
+        document.body.className="dark";
+    }
+   function typeAndScream() {
+
+
+        var personName = document.getElementById("name").value;
+
+        alert("I told you not to do that " + personName);
+
+    } 
+       function finishTheStory() {
+        document.getElementById("story").innerHTML ="so i carefully searched the damp deagon.there you are!";
+       }
+   
+   </script>
+</body>
+</html>
